@@ -105,12 +105,13 @@ describe('Portfolio content, privacy, and UI requirements', () => {
     expect(screen.getByText('Korean Developers Australia')).toBeInTheDocument();
   });
 
-  it('includes all 10 prioritised projects, marks HARU AI Smart Dashboard In Progress, and opens project modal', () => {
+  it('includes all 10 prioritised projects, features HARU Smart Dashboard with GitHub link, and opens project modal', () => {
     const primary = projects.filter((p) => !p.secondary);
     expect(primary.length).toBe(10);
 
-    const haruDashboard = primary.find((p) => p.id === 'haru-ai-smart-dashboard');
-    expect(haruDashboard?.status).toBe('In Progress');
+    const haruDashboard = primary.find((p) => p.id === 'haru-smart-dashboard');
+    expect(haruDashboard?.title).toBe('HARU Smart Dashboard');
+    expect(haruDashboard?.links.some((l) => l.href === 'https://github.com/jinyorjin/haru-smart-dashboard')).toBe(true);
 
     render(
       <MemoryRouter initialEntries={['/projects']} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
