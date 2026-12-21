@@ -1,0 +1,6 @@
+private/
+*.log
+firebase-debug.log*
+.env
+.env.*
+node_modules/

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eunjin Kim (Jin) — Public Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #0f172a;
+        --muted: #475569;
+        --border: #e2e8f0;
+        --accent: #1e40af;
+        --bg: #f8fafc;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        color: var(--ink);
+        background: var(--bg);
+        line-height: 1.55;
+        font-size: 14px;
+      }
+      .toolbar {
+        max-width: 860px;
+        margin: 20px auto 0;
+        padding: 0 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+      }
+      .toolbar a,
+      .toolbar button {
+        font-family: inherit;
+        font-size: 13px;
+        font-weight: 500;
+        padding: 8px 14px;
+        border-radius: 6px;
+        border: 1px solid var(--border);
+        background: #ffffff;
+        color: var(--ink);
+        text-decoration: none;
+        cursor: pointer;
+      }
+      .toolbar button.primary {
+        background: var(--ink);
+        color: #ffffff;
+        border-color: var(--ink);
+      }
+      .page {
+        max-width: 860px;
+        margin: 16px auto 48px;
+        background: #ffffff;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 40px 44px;
+      }
+      header {
+        border-bottom: 2px solid var(--ink);
+        padding-bottom: 14px;
+        margin-bottom: 20px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 26px;
+        letter-spacing: -0.02em;
+      }
+      .preferred {
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--muted);
+        margin-left: 6px;
+      }
+      .headline {
+        margin: 4px 0 8px;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--accent);
+      }
+      .contact-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 14px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+      .contact-row a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      .contact-row a:hover {
+        text-decoration: underline;
+      }
+      section {
+        margin-bottom: 20px;
+      }
+      h2 {
+        margin: 0 0 10px;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--accent);
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 4px;
+      }
+      .entry {
+        margin-bottom: 12px;
+      }
+      .entry-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .entry-title {
+        font-weight: 600;
+        color: var(--ink);
+      }
+      .entry-org {
+        color: var(--muted);
+      }
+      .entry-date {
+        font-size: 12.5px;
+        color: var(--muted);
+        white-space: nowrap;
+      }
+      ul {
+        margin: 6px 0 0;
+        padding-left: 18px;
+      }
+      li {
+        margin-bottom: 4px;
+      }
+      p {
+        margin: 0 0 8px;
+      }
+      .skill-line {
+        margin-bottom: 5px;
+      }
+      .skill-line strong {
+        color: var(--ink);
+      }
+      .privacy-note {
+        margin-top: 20px;
+        padding-top: 12px;
+        border-top: 1px solid var(--border);
+        font-size: 12px;
+        color: var(--muted);
+      }
+      @media print {
+        @page {
+          size: A4;
+          margin: 14mm 15mm;
+        }
+        body {
+          background: #ffffff;
+          font-size: 11.8px;
+          line-height: 1.48;
+        }
+        .toolbar {
+          display: none;
+        }
+        .page {
+          margin: 0;
+          border: none;
+          border-radius: 0;
+          padding: 0;
+          max-width: none;
+        }
+        section {
+          margin-bottom: 14px;
+        }
+        .entry {
+          margin-bottom: 9px;
+          break-inside: avoid;
+        }
+        .privacy-note {
+          margin-top: 14px;
+          padding-top: 8px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar">
+      <a href="/">Back to Portfolio</a>
+      <button type="button" class="primary" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+
+    <main class="page">
+      <header>
+        <h1>EUNJIN KIM <span class="preferred">(Jin)</span></h1>
+        <p class="headline">Computer Science Graduate | Cloud, Infrastructure &amp; Cyber Security</p>
+        <div class="contact-row">
+          <span>Melbourne, Victoria, Australia</span>
+          <span>&middot;</span>
+          <a href="mailto:lqye92@gmail.com">lqye92@gmail.com</a>
+          <span>&middot;</span>
+          <a href="https://www.linkedin.com/in/eunjin-kim-02455a160" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <span>&middot;</span>
+          <a href="https://github.com/jinyorjin" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span>&middot;</span>
+          <a href="https://qr-portfolio.vercel.app" target="_blank" rel="noopener noreferrer">Portfolio</a>
+        </div>
+      </header>
+
+      <section>
+        <h2>Career Objective</h2>
+        <p>
+          Recent Computer Science graduate from Deakin University (Distinction) with several years of experience in public healthcare, where I developed strong communication, teamwork and problem-solving skills. I have built hands-on cloud and security projects using Azure, Microsoft Entra ID, Defender for Endpoint, Microsoft Sentinel and AWS. I am keen to start my career in cloud, IT infrastructure or security and keep learning from experienced professionals.
+        </p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="entry">
+          <div class="entry-header">
+            <div><span class="entry-title">Bachelor of Computer Science</span> <span class="entry-org">— Deakin University, Melbourne</span></div>
+            <span class="entry-date">Graduated Oct 2026, Distinction</span>
+          </div>
+          <p>Focus: Artificial Intelligence, Full-Stack Development, Cloud Computing (AWS, Azure), Data Structures and C# Programming.</p>
+        </div>
+        <div class="entry">
+          <div class="entry-header">
+            <div><span class="entry-title">Diploma of Information Technology</span> <span class="entry-org">— Global Business College of Australia</span></div>
+            <span class="entry-date">2023</span>
+          </div>
+          <p>Skills: React, Node.js, REST APIs, Database Management.</p>
+        </div>
+        <p>
+          <strong>Certifications:</strong> AWS Certified Cloud Practitioner (CLF-C02), Dec 2026 &middot; OCI 2025 Foundations Associate, Jan 2026 &middot; OCI 2025 AI Foundations Associate, Jan 2026 &middot; Postman API Fundamentals Student Expert, Dec 2025 &middot; Cisco Networking Academy: Introduction to IoT, Dec 2025 &middot; Arduino Certification: Electronics and Physical Computing, Dec 2025
+        </p>
+      </section>
+
+      <section>
+        <h2>Professional Experience</h2>
+        <div class="entry">
+          <div class="entry-header">
+            <div><span class="entry-title">Software Development Intern (Next.js &amp; Data Integration)</span> <span class="entry-org">— IISRI</span></div>
+            <span class="entry-date">Apr 2026 – Jun 2026</span>
+          </div>
+          <ul>
+            <li>Improved a Next.js and TypeScript scrolling survey feature by implementing progressive question display, response saving and final submission logic.</li>
+            <li>Tested multiple survey flow scenarios, including conditional question display and answer saving, to improve usability, reliability and data accuracy.</li>
+            <li>Used Git and SourceTree to manage task branches, review code changes and document technical evidence across a 160-hour placement.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-header">
+            <div><span class="entry-title">Dental Assistant</span> <span class="entry-org">— Royal Melbourne Dental Hospital, Melbourne</span></div>
+            <span class="entry-date">April 2019 – Present</span>
+          </div>
+          <ul>
+            <li>Supported clinicians, administrative staff and patients in a high-volume public hospital, responding calmly to requests and explaining information clearly.</li>
+            <li>Managed more than 200 confidential patient records each week using Titanium while following strict privacy and accuracy requirements.</li>
+            <li>Troubleshot daily workflow issues involving appointments, digital records, equipment and clinical coordination, escalating problems to the appropriate team when required.</li>
+            <li>Managed competing priorities and urgent requests while maintaining clear communication.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Selected Technical Projects</h2>
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">Haru Technologies – Enterprise Cloud &amp; Security Lab</span>
+            <span class="entry-date">Azure, Entra ID, Bicep, Defender, Sentinel</span>
+          </div>
+          <ul>
+            <li>Configured identity management, RBAC and secure API authentication using Microsoft Entra ID.</li>
+            <li>Deployed Azure infrastructure and applications using Bicep, GitHub Actions and OIDC.</li>
+            <li>Implemented endpoint security, verified EDR threat detection, and tested device isolation and recovery.</li>
+            <li>Integrated Microsoft Sentinel for security monitoring, KQL log analysis, incident investigation and dashboard reporting.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">Happy Tails Pet Shop SPA (High Distinction)</span>
+            <span class="entry-date">Vue 3, AWS S3, CloudFront, Terraform, OIDC</span>
+          </div>
+          <ul>
+            <li>Provisioned secure AWS infrastructure using Terraform, including private S3 storage, CloudFront, HTTPS and Origin Access Control (OAC).</li>
+            <li>Implemented a GitHub Actions CI/CD pipeline using OIDC, IAM roles and temporary AWS credentials for automated deployment.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">DentalEasy — AI Dental Education App (High Distinction)</span>
+            <span class="entry-date">Android, Java, Gemini AI, AWS Lambda, Cognito</span>
+          </div>
+          <ul>
+            <li>Built an Android application explaining dental terminology and after-care in plain English with urgent symptom checks and local fallback logic.</li>
+            <li>Migrated the AI backend to AWS Lambda, API Gateway and Amazon Cognito, using AWS Secrets Manager to store the API key securely.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">Aboriginal Art Gallery Discovery Backend (High Distinction)</span>
+            <span class="entry-date">ASP.NET Core, C#, PostgreSQL, AWS EC2 &amp; RDS</span>
+          </div>
+          <ul>
+            <li>Developed ASP.NET Core REST APIs with Haversine geospatial search, tested via Swagger, Postman and Newman (15 requests, zero failures).</li>
+            <li>Migrated the API and PostgreSQL database to Amazon EC2 and RDS with VPC security groups, TLS encryption and environment variables.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">Baby Naps Sleep Tracker (High Distinction)</span>
+            <span class="entry-date">React, Firebase, Jenkins, Azure Blob Storage</span>
+          </div>
+          <ul>
+            <li>Automated a Jenkins CI/CD pipeline with SonarQube checks, reducing manual deployment time by roughly 20%, and deployed the frontend to Azure Blob Storage with HTTPS.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">Urban Streetscape Intervention Analysis &amp; Garmin Watch Integration</span>
+            <span class="entry-date">Industry Capstones (2025 – 2026)</span>
+          </div>
+          <ul>
+            <li>Coordinated the Infrastructure Victoria cycling data subgroup, leading initial site-matching, data-quality checks and repeatable dataset documentation.</li>
+            <li>Collaborated in a 16-member Agile team building Garmin wearable health features (Monkey C &amp; C#) and executing 20+ real-device and simulator test scenarios.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <p class="skill-line"><strong>Cloud &amp; Security:</strong> Microsoft Azure, Microsoft Entra ID, RBAC, Defender for Endpoint (EDR), Microsoft Sentinel, KQL, AWS (EC2, S3, RDS, CloudFront, Lambda, API Gateway, Cognito, Secrets Manager, IAM), OCI Foundations.</p>
+        <p class="skill-line"><strong>DevOps &amp; IaC:</strong> Azure Bicep, Terraform, GitHub Actions (OIDC), Jenkins, SonarQube, Gitleaks, CI/CD.</p>
+        <p class="skill-line"><strong>Programming &amp; Frameworks:</strong> JavaScript, TypeScript (basic), Python, C#, Java, Kotlin, Monkey C, Bash, PowerShell, React, Next.js, Vue 3, Node.js, ASP.NET Core.</p>
+        <p class="skill-line"><strong>Databases &amp; Tools:</strong> PostgreSQL, Firebase Firestore, Git, GitHub, SourceTree, Postman, Newman, Swagger, VirtualBox.</p>
+        <p class="skill-line"><strong>Operating Systems &amp; Support:</strong> Windows, Linux, basic hardware and software troubleshooting, issue identification and escalation, Cisco Networking Academy (IoT), Arduino.</p>
+        <p class="skill-line"><strong>Languages:</strong> English, Korean.</p>
+      </section>
+
+      <section>
+        <h2>Programs &amp; Availability</h2>
+        <p>Grad Girls – Women 4 STEM (2026 Cohort) &middot; Korean Developers Australia (Community Participant)</p>
+        <p>Available for full-time graduate employment. Full working rights in Australia. References available upon request.</p>
+      </section>
+
+      <p class="privacy-note">
+        Public-safe resume version — full residential address and personal telephone number intentionally omitted. Full contact details available on request via email.
+      </p>
+    </main>
+  </body>
+</html>
