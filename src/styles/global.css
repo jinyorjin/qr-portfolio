@@ -620,6 +620,14 @@ button {
   object-position: top center;
 }
 
+.project-thumb-video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: var(--bg-subtle);
+  display: block;
+}
+
 .project-thumb-placeholder {
   height: 100%;
   display: flex;
@@ -872,6 +880,29 @@ button {
   padding: 0.55rem 0.7rem;
   font-size: 0.78rem;
   color: var(--text-muted);
+}
+
+.modal-video-figure {
+  margin: 0;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--bg-page);
+}
+
+.modal-video {
+  display: block;
+  max-height: 460px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: var(--bg-subtle);
+}
+
+.modal-video-figure figcaption {
+  padding: 0.6rem 0.85rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-subtle);
 }
 
 /* ── Timeline (About) ───────────────────────────────────────── */

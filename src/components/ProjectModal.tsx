@@ -114,6 +114,26 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
 
           {project.architecture && <ArchitectureDiagram architecture={project.architecture} />}
 
+          {project.video && (
+            <div>
+              <h3 className="modal-section-title">Project Demo</h3>
+              <figure className="modal-video-figure">
+                <video
+                  className="modal-video"
+                  src={project.video.src}
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  controls
+                  preload="metadata"
+                  aria-label={project.video.label}
+                />
+                <figcaption>{project.video.caption}</figcaption>
+              </figure>
+            </div>
+          )}
+
           {project.screenshots.length > 0 && (
             <div>
               <h3 className="modal-section-title">Project Screenshots</h3>

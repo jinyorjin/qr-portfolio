@@ -120,13 +120,16 @@ describe('Portfolio content, privacy, and UI requirements', () => {
 
     const haruDashboard = primary.find((p) => p.id === 'haru-smart-dashboard');
     expect(haruDashboard?.title).toBe('HARU Smart Dashboard');
+    expect(haruDashboard?.video?.src).toBe('/assets/projects/haru-smart-dashboard-demo.mp4');
     expect(haruDashboard?.links.some((l) => l.href === 'https://github.com/jinyorjin/haru-smart-dashboard')).toBe(true);
 
-    render(
+    const { container } = render(
       <MemoryRouter initialEntries={['/projects']} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
         <AppRoutes />
       </MemoryRouter>
     );
+
+    expect(container.querySelector('video[src="/assets/projects/haru-smart-dashboard-demo.mp4"]')).toBeInTheDocument();
 
     const detailButtons = screen.getAllByRole('button', { name: /View details/i });
     fireEvent.click(detailButtons[0]);

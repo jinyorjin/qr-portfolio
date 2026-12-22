@@ -14,7 +14,18 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onSelect }) =
   return (
     <article className="project-card">
       <div className="project-thumb">
-        {leadScreenshot ? (
+        {project.video ? (
+          <video
+            className="project-thumb-video"
+            src={project.video.src}
+            autoPlay
+            loop
+            muted
+            playsInline
+            preload="metadata"
+            aria-label={project.video.label}
+          />
+        ) : leadScreenshot ? (
           <img src={leadScreenshot.src} alt={leadScreenshot.alt} loading="lazy" />
         ) : (
           <div className="project-thumb-placeholder">

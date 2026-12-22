@@ -8,6 +8,12 @@ export interface ProjectImage {
   caption: string;
 }
 
+export interface ProjectVideo {
+  src: string;
+  label: string;
+  caption: string;
+}
+
 export interface ArchitectureFlow {
   title: string;
   nodes: { label: string; detail: string }[];
@@ -34,6 +40,7 @@ export interface ProjectItem {
   shortDescription: string;
   technologies: string[];
   screenshots: ProjectImage[];
+  video?: ProjectVideo;
   architecture?: ArchitectureFlow;
   links: ProjectLink[];
   whatIImplemented: string[];
@@ -153,13 +160,12 @@ export const projects: ProjectItem[] = [
       '4.2-inch E-Paper Display',
       'SPI / GPIO',
     ],
-    screenshots: [
-      {
-        src: '/assets/projects/haru-smart-dashboard.jpg',
-        alt: 'HARU Smart Dashboard running on a Raspberry Pi Zero 2 W wired to a 4.2-inch Waveshare e-paper display',
-        caption: 'Physical 4.2-inch Waveshare e-paper display wired to a Raspberry Pi Zero 2 W showing the date, weather, calendar events, daily message and lucky details.',
-      },
-    ],
+    screenshots: [],
+    video: {
+      src: '/assets/projects/haru-smart-dashboard-demo.mp4',
+      label: 'HARU Smart Dashboard demonstration video',
+      caption: 'Demo of HARU Smart Dashboard running with the Azure web app, Raspberry Pi Zero 2 W and physical 4.2-inch Waveshare e-paper display.',
+    },
     architecture: {
       title: 'Cloud & Hardware Update Architecture',
       nodes: [
