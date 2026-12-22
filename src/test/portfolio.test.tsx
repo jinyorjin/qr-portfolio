@@ -71,6 +71,15 @@ describe('Portfolio content, privacy, and UI requirements', () => {
 
     expect(await screen.findByText('128')).toBeInTheDocument();
     expect(screen.getByAltText(/QR code linking to Eunjin Kim/i)).toBeInTheDocument();
+    expect(screen.getByText('Hire Me.exe')).toBeInTheDocument();
+    expect(screen.getByText('Job search in progress...')).toBeInTheDocument();
+    const video = container.querySelector('video');
+    expect(video).toBeInTheDocument();
+    expect(video).toHaveAttribute('src', '/assets/hire-me.mp4');
+    expect(video?.autoplay).toBe(true);
+    expect(video?.loop).toBe(true);
+    expect(video?.muted).toBe(true);
+    expect(video?.playsInline).toBe(true);
     expect(EMOJI_PATTERN.test(container.textContent || '')).toBe(false);
   });
 

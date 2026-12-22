@@ -332,8 +332,8 @@ button {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 240px;
-  gap: 3rem;
+  grid-template-columns: minmax(0, 1fr) 168px 224px;
+  gap: 2rem;
   align-items: center;
 }
 
@@ -415,13 +415,78 @@ button {
 }
 
 .hero-photo {
-  width: 220px;
-  height: 220px;
+  width: 168px;
+  height: 168px;
   border-radius: 50%;
   object-fit: cover;
   object-position: center 20%;
   border: 3px solid var(--bg-surface);
   box-shadow: 0 0 0 1px var(--border-strong), var(--shadow-md);
+}
+
+/* ── Hire Me.exe Video Card ─────────────────────────────────── */
+.hire-me-card {
+  margin: 0;
+  width: 100%;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.hire-me-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.45rem 0.7rem;
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.hire-me-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.hire-me-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--border-strong);
+}
+
+.hire-me-title {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  letter-spacing: 0.01em;
+}
+
+.hire-me-media {
+  aspect-ratio: 4 / 5;
+  background: var(--bg-muted);
+  overflow: hidden;
+}
+
+.hire-me-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hire-me-caption {
+  padding: 0.5rem 0.7rem;
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  text-align: center;
 }
 
 /* ── Grid Helpers ───────────────────────────────────────────── */
@@ -1194,10 +1259,10 @@ button {
 }
 
 /* ── Responsive ─────────────────────────────────────────────── */
-@media (max-width: 900px) {
+@media (max-width: 960px) {
   .hero-grid {
     grid-template-columns: 1fr;
-    gap: 2rem;
+    gap: 1.75rem;
   }
 
   .hero-photo-wrap {
@@ -1206,8 +1271,13 @@ button {
   }
 
   .hero-photo {
-    width: 150px;
-    height: 150px;
+    width: 140px;
+    height: 140px;
+  }
+
+  .hire-me-card {
+    max-width: 240px;
+    width: 100%;
   }
 
   .skills-layout {

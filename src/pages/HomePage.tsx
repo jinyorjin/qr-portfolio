@@ -84,6 +84,30 @@ export const HomePage: React.FC = () => {
               className="hero-photo"
             />
           </div>
+
+          <figure className="hire-me-card">
+            <div className="hire-me-header">
+              <span className="hire-me-dots" aria-hidden="true">
+                <span />
+                <span />
+                <span />
+              </span>
+              <span className="hire-me-title">Hire Me.exe</span>
+            </div>
+            <div className="hire-me-media">
+              <video
+                className="hire-me-video"
+                src="/assets/hire-me.mp4"
+                autoPlay
+                loop
+                muted
+                playsInline
+                preload="metadata"
+                aria-label="Arduino Hire Me demonstration video"
+              />
+            </div>
+            <figcaption className="hire-me-caption">Job search in progress...</figcaption>
+          </figure>
         </div>
       </section>
 
